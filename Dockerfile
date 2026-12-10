@@ -1,5 +1,5 @@
 
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:0f4a6743b4ca474d54df15b37aaffa760b0f856ad44cb44d97759940c8cc1c8f AS prod
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:191ede470bba2729d81c64e69527a07c47be8b0e94fa168dc8feb46bc3c5bc33 AS prod
 
 LABEL konflux.additional-tags="0.6.0"
 
